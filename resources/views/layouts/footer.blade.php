@@ -1,0 +1,11 @@
+</div>
+</main>
+
+<footer class="bg-dark text-white text-center py-3 mt-auto">
+    © 2026 Laundry Sepatu
+</footer>
+
+<!-- WAJIB -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
