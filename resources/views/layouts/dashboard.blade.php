@@ -1,7 +1,7 @@
 @include('layouts.header')
 
 <div class="text-center mb-4">
-    <h1 class="fw-bold">👟 Sistem Laundry Sepatu</h1>
+    <h1 class="fw-bold">👟 Sistem Manajemen Cuci Sepatu</h1>
     <p class="text-muted mb-0">Kelola pelanggan, layanan, dan pesanan dengan mudah</p>
 </div>
 
@@ -31,7 +31,7 @@
         <div class="card shadow-sm h-100">
             <div class="card-body text-center d-flex flex-column">
                 <h5 class="card-title">Pesanan</h5>
-                <p class="card-text text-muted">Kelola transaksi laundry</p>
+                <p class="card-text text-muted">Kelola transaksi cuci sepatu</p>
                 <a href="/pesanan" class="btn btn-warning mt-auto">Masuk</a>
             </div>
         </div>

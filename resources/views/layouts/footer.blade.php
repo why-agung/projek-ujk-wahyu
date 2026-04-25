@@ -2,7 +2,7 @@
 </main>
 
 <footer class="bg-dark text-white text-center py-3 mt-auto">
-    © 2026 Laundry Sepatu
+    © 2026 Sistem Manajemen Cuci Sepatu
 </footer>
 
 <!-- WAJIB -->
